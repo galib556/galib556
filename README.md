@@ -1,53 +1,49 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Farhan%20Shariar&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=CSE%20@%20KUET%20%7C%20Competitive%20Programmer%20%7C%20Embedded%20Systems&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:0d1117&height=220&section=header&text=Farhan%20Shariar&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=CSE%20%40%20KUET%20·%20Competitive%20Programmer%20·%20Embedded%20Systems&descAlignY=58&descSize=17&descColor=8b949e&animation=fadeIn" width="100%"/>
 
 </div>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Competitive+Programmer;2-Star+%40+CodeChef;500%2B+Problems+Solved;Embedded+Systems+Builder;IoT+%26+ESP32+Developer;DSA+%26+Algorithms+Enthusiast&font=Fira+Code&center=true&width=500&height=50&color=58a6ff&vCenter=true&pause=900&size=20" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com/?lines=500%2B+Problems+Across+All+Judges;2-Star+%40+CodeChef;Writing+Tight+C%2B%2B+Since+Day+One;Building+on+ESP32+%26+Bare+Metal;Where+Hardware+Meets+Algorithms;Open+to+Opportunities+%26+Collabs&font=Fira+Code&center=true&width=520&height=52&color=58a6ff&vCenter=true&pause=1000&size=19" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=galib556&label=Profile+Views&color=0e75b6&style=for-the-badge" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/galib556?label=Followers&style=for-the-badge&color=0e75b6" />
+  <img src="https://komarev.com/ghpvc/?username=galib556&label=Profile%20Views&color=0e75b6&style=flat-square" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/github/followers/galib556?label=Followers&style=flat-square&color=0e75b6" />
+</p>
+
+<br/>
+
+<p align="center">
+  <em>"The best way to predict the future is to build it — one commit at a time."</em>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 👤 About Me
 
-CSE undergraduate at **Khulna University of Engineering & Technology (KUET)**. I spend most of my time on competitive programming and building things with microcontrollers. I enjoy the intersection of software and hardware — writing tight C++ for contests and burning firmware onto chips.
+CSE undergraduate at **Khulna University of Engineering & Technology (KUET)**. I live at the intersection of competitive programming and embedded systems — equal parts algorithm design and hardware hacking. I write contest code in C++ and flash firmware onto microcontrollers for fun.
 
-- 🏆 **2-Star** rated on CodeChef
-- 🧩 **500+ problems** solved across Codeforces, CodeChef, LeetCode and more
-- 🔧 Building with **ESP32**, Arduino, and embedded C/C++
-- 📡 Interested in **IoT**, embedded systems, and edge AI
-- 🤖 Exploring **ML/AI** applications on resource-constrained hardware
+- 🎓 Studying **Computer Science & Engineering** at KUET
+- 🏆 **2-Star** on CodeChef · **500+ problems solved** in total across all judges
+- 🔧 Currently building IoT devices with **ESP32** and embedded C/C++
+- 🤖 Exploring **AI/ML** integration on resource-constrained hardware
+- 🌱 Deepening knowledge in **DSA**, **graph theory**, and **number theory**
+- 🤝 Open to collaborate on **CP problem-setting**, **IoT projects**, and **open-source**
 - 📍 Based in **Rangpur, Bangladesh**
-- 📬 Reach me at **f.s.galib91@gmail.com**
+- 📬 **f.s.galib91@gmail.com**
 
 ---
 
-## 🔗 Connect
+## 🔭 Currently Working On
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/farhan-shariar-574294306" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/share/18w3rQST1C/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/farhan_galib_" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:f.s.galib91@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+| Project | Description | Stack |
+|---|---|---|
+| 🚗 **ESP32 Smart Car** | WiFi-controlled RC car with browser-based touch UI, no app needed | ESP32 · C++ · WebServer |
+| 🎙️ **ESP32 Voice Assistant** | Offline AI voice assistant on ESP32-S3 using Xiaozhi firmware | ESP32-S3 · Embedded C |
+| 📚 **CP Problem Archive** | Organized solutions across Codeforces, CodeChef & LeetCode | C++ · DSA |
 
 ---
 
@@ -65,11 +61,13 @@ CSE undergraduate at **Khulna University of Engineering & Technology (KUET)**. I
   </a>
 </p>
 
-| Platform | Handle | Rating / Status |
+| Platform | Handle | Status |
 |---|---|---|
 | 🟦 Codeforces | [farhan_shariar](https://codeforces.com/profile/farhan_shariar) | Active |
 | ⭐⭐ CodeChef | [farhan_shariar](https://www.codechef.com/users/farhan_shariar) | **2-Star** |
-| 🟡 LeetCode | [farhan_shariar](https://leetcode.com/u/farhan_shariar/) | 500+ solved |
+| 🟡 LeetCode | [farhan_shariar](https://leetcode.com/u/farhan_shariar/) | Active |
+
+> 🧩 **500+ problems solved in total across all platforms combined.**
 
 <p align="left">
   <img src="https://leetcard.jacoblin.cool/farhan_shariar?theme=dark&font=Karma&ext=contest" alt="LeetCode Stats" />
@@ -81,9 +79,9 @@ CSE undergraduate at **Khulna University of Engineering & Technology (KUET)**. I
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills & Tech Stack
 
-**Languages**
+**Programming Languages**
 
 <p align="left">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
@@ -91,12 +89,22 @@ CSE undergraduate at **Khulna University of Engineering & Technology (KUET)**. I
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-**Embedded / Hardware**
+**Embedded & Hardware**
 
 <p align="left">
   <img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Embedded C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/Embedded%20C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/IoT-00B4D8?style=for-the-badge&logo=internetofthings&logoColor=white" />
+</p>
+
+**Core Competencies**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Data%20Structures-0052CC?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Algorithms-6B48FF?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Competitive%20Programming-E44C30?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
 </p>
 
 **Tools**
@@ -104,8 +112,19 @@ CSE undergraduate at **Khulna University of Engineering & Technology (KUET)**. I
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VS Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
+
+---
+
+## 🤝 Open to Collaborate On
+
+- 🧠 Competitive programming team contests & problem-setting
+- 📡 IoT and embedded systems projects (ESP32, Arduino, RTOS)
+- 🤖 On-device / edge AI/ML experiments
+- 📂 Open-source DSA libraries or CP utilities
+
+> If you're building something interesting in any of these areas, feel free to reach out.
 
 ---
 
@@ -138,6 +157,25 @@ CSE undergraduate at **Khulna University of Engineering & Technology (KUET)**. I
 
 ---
 
+## 📬 Reach Me
+
+<p align="left">
+  <a href="mailto:f.s.galib91@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/farhan-shariar-574294306" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/share/18w3rQST1C/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/farhan_galib_" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:0d1117&height=100&section=footer" width="100%"/>
 </div>
